@@ -125,6 +125,9 @@ summary .pm::after { transform: rotate(90deg); }
 details[open] summary .pm::after { transform: rotate(0deg); }
 details p { padding: 0 20px 20px; max-width: 52ch; }
 .faq-more { margin-top: 20px; }
+.pick-more { margin-top: 40px; font-size: var(--t-body); }
+.pick-more a { color: var(--sun); text-underline-offset: 3px; }
+.pick-more a:hover { color: var(--sun-hi); }
 
 /* close: the sunrise itself, text beside */
 .close { padding: 0; }
@@ -172,6 +175,7 @@ details p { padding: 0 20px 20px; max-width: 52ch; }
   .light-pic { grid-column: 2; grid-row: 1; }
   .light-row { grid-column: 3; grid-row: 1; padding: 20px 24px; }
   .pick .sec-h { margin-left: calc((100% - 64px) * 3 / 12 + 32px); }
+  .pick-more { margin-left: calc((100% - 64px) * 3 / 12 + 32px); }
   .cells { grid-template-columns: repeat(3, 1fr); }
   .cell { min-height: 440px; }
   .cell:last-child:nth-child(odd) { grid-column: auto; }
