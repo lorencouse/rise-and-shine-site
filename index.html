@@ -26,6 +26,60 @@
 <link rel="stylesheet" href="home.css">
 <script src="sun.js" defer></script>
 <script src="home.js" defer></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": [
+    "SoftwareApplication",
+    "MobileApplication"
+   ],
+   "@id": "https://lorencouse.github.io/rise-and-shine-site/#app",
+   "name": "Rise and Shine: Sunrise Alarm",
+   "alternateName": "Rise and Shine",
+   "description": "A free iPhone and Apple Watch alarm that moves with sunrise every day, inside the hours you choose.",
+   "operatingSystem": "iOS 26 or later",
+   "applicationCategory": "UtilitiesApplication",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "downloadUrl": "https://apps.apple.com/app/id6821180122",
+   "installUrl": "https://apps.apple.com/app/id6821180122",
+   "url": "https://lorencouse.github.io/rise-and-shine-site/",
+   "image": "https://lorencouse.github.io/rise-and-shine-site/img/og.png",
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://lorencouse.github.io/rise-and-shine-site/#kouzr",
+    "name": "Kouzr, Inc.",
+    "url": "https://lorencouse.github.io/rise-and-shine-site/",
+    "sameAs": [
+     "https://apps.apple.com/us/developer/kouzr-inc/id6813197802"
+    ]
+   },
+   "author": {
+    "@id": "https://lorencouse.github.io/rise-and-shine-site/#kouzr"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://lorencouse.github.io/rise-and-shine-site/#website",
+   "name": "Rise and Shine",
+   "url": "https://lorencouse.github.io/rise-and-shine-site/",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://lorencouse.github.io/rise-and-shine-site/#kouzr"
+   },
+   "about": {
+    "@id": "https://lorencouse.github.io/rise-and-shine-site/#app"
+   },
+   "dateModified": "2026-12-07"
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header>
@@ -40,11 +94,18 @@
 
 <main id="top">
 <div class="hero">
-  <h1><span class="a rise">An alarm that</span><span class="b rise" style="--i:1">follows the sun</span></h1>
+  <h1><span class="eyebrow">Rise and Shine, the sunrise alarm for iPhone<span class="sr">:</span></span> <span class="a">An alarm that</span> <span class="b">follows the sun</span></h1>
+  <div class="below">
+    <p class="lede">Rise and Shine is a free iPhone and Apple Watch alarm that moves with sunrise every day, inside the hours you choose.</p>
+    <div class="actions">
+      <a class="btn" href="https://apps.apple.com/app/id6821180122">Get it free on the App Store</a>
+      <small>iPhone and Apple Watch, iOS 26 or later</small>
+    </div>
+  </div>
 
-  <div class="reel rise" style="--i:2">
-    <div class="sliver" aria-hidden="true"><span data-f="prevday">Thu 29 Oct</span><span data-f="prevtime">7:02 AM</span></div>
-    <!-- the app's own Next alarm card; without script it shows San Francisco on 30 October -->
+  <div class="reel">
+    <div class="sliver" aria-hidden="true"><span data-f="prevday">The morning before</span><span data-f="prevtime">7:02 AM</span></div>
+    <!-- the app's own Next alarm card; without script it shows a dateless example morning -->
     <article class="card morning" data-ui>
       <div class="pager">
         <button type="button" class="needs-js" data-step="-1" aria-label="Previous morning" disabled>‹</button>
@@ -58,7 +119,7 @@
         <button type="button" class="chip needs-js" id="here">Use my location</button>
       </div>
       <p class="clock" aria-live="polite"><span data-f="time">7:03</span><small data-f="ampm">AM</small></p>
-      <p class="when"><b data-f="day">Fri 30 Oct</b> · <span data-f="sun">sunrise 7:33</span></p>
+      <p class="when"><b data-f="day">An example morning</b> · <span data-f="sun">sunrise 7:33</span></p>
       <p class="window-note" data-f="note">Inside your window, 5:30 to 8:00.</p>
       <div class="seg needs-js" role="group" aria-label="Wake with">
         <button type="button" data-anchor="firstLight" aria-pressed="false">First light</button>
@@ -73,16 +134,9 @@
         </span>
       </div>
     </article>
-    <div class="sliver next" aria-hidden="true"><span data-f="nextday">Sat 31 Oct</span><span data-f="nexttime">7:04 AM</span></div>
+    <div class="sliver next" aria-hidden="true"><span data-f="nextday">The morning after</span><span data-f="nexttime">7:04 AM</span></div>
   </div>
 
-  <div class="below">
-    <p class="lede rise" style="--i:3">Rise and Shine moves your iPhone alarm with sunrise every day, and never past the hours you set.</p>
-    <div class="actions rise" style="--i:4">
-      <a class="btn" href="https://apps.apple.com/app/id6821180122">Get it free on the App Store</a>
-      <small>iPhone and Apple Watch, iOS 26 or later</small>
-    </div>
-  </div>
 </div>
 
 <section class="pick wrap" aria-labelledby="pick-h">
@@ -216,7 +270,7 @@
 
 <section class="close" aria-labelledby="close-h">
   <div class="close-pic">
-    <video autoplay muted loop playsinline preload="metadata" poster="img/timelapse.jpg" width="854" height="480" aria-hidden="true"><source src="img/timelapse.webm" type="video/webm"></video>
+    <video muted loop playsinline preload="none" poster="img/timelapse.jpg" width="854" height="480" aria-hidden="true"><source src="img/timelapse.webm" type="video/webm"></video>
   </div>
   <div class="close-text">
     <h2 id="close-h" class="rise">Set it once</h2>
@@ -229,12 +283,14 @@
 <footer>
   <div class="tile statement">
     <p class="lg">Rise and Shine works out sunrise on your phone and nowhere else.</p>
+    <p class="sm maker">Made by <a href="https://apps.apple.com/us/developer/kouzr-inc/id6813197802">Kouzr, Inc.</a>, the developer of Rise and Shine. Help and bug reports go straight to the people who build it.</p>
+    <p class="sm">Updated <time datetime="2026-12-07">December 7, 2026</time></p>
     <p class="sm">Photographs via Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Astronomical_twilight_in_Bromo.jpg">"Astronomical twilight in Bromo"</a> by Nugroho Adie, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Rh%C3%B6nblick_vom_Noppen_bei_Keulos_in_die_Morgend%C3%A4mmerung.jpg">"Rhönblick vom Noppen bei Keulos in die Morgendämmerung"</a> by GerritR, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Sunrise_over_Sukhna.jpg">"Sunrise over Sukhna"</a> by Unpetitprole, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Sunrise_Timelapse_(30174294051).webm">"Sunrise Timelapse"</a> by Shenandoah National Park, public domain.</p>
   </div>
-  <div class="tile nav"><h2>Pages</h2>
+  <div class="tile nav"><p class="tile-h">Pages</p>
     <ul><li><a href="support.html">Support</a></li><li><a href="privacy.html">Privacy policy</a></li><li><a href="https://apps.apple.com/app/id6821180122">App Store</a></li></ul></div>
-  <div class="tile sky" data-sky hidden><h2>Tomorrow's sunrise in <span data-sky="city">San Francisco</span></h2><p class="big" data-sky="next">7:33 AM</p></div>
-  <div class="tile mail"><h2>Help and bugs</h2><a href="mailto:cousethemouse@gmail.com">cousethemouse@gmail.com</a></div>
+  <div class="tile sky" data-sky hidden><p class="tile-h">Tomorrow's sunrise in <span data-sky="city">your city</span></p><p class="big" data-sky="next">Worked out on your phone</p></div>
+  <div class="tile mail"><p class="tile-h">Help and bugs</p><a href="mailto:cousethemouse@gmail.com">cousethemouse@gmail.com</a></div>
   <div class="tile mark" aria-hidden="true"><p>Rise and Shine</p></div>
   <a class="tile go" href="https://apps.apple.com/app/id6821180122">Get it free
     <svg width="56" height="32" viewBox="0 0 56 32" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16h46M36 3l14 13-14 13"/></svg></a>

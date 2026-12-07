@@ -56,13 +56,14 @@ footer { padding: 6px; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; 
 .tile.go:hover { background: var(--sun-hi); }
 .tile.go svg { align-self: flex-end; transition: transform .2s var(--ease); }
 .tile.go:hover svg { transform: translateX(6px); }
-.tile h2 { font-size: var(--t-small); font-weight: 600; letter-spacing: 0; line-height: 1.3; color: var(--soft); }
+.tile .tile-h { font-size: var(--t-small); font-weight: 600; letter-spacing: 0; line-height: 1.3; color: var(--soft); }
 .tile ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; font-size: var(--t-body); }
 .tile ul a { text-decoration: none; display: inline-block; padding: 6px 0; }
 .tile ul a:hover { color: var(--sun); }
 .tile .lg { font-size: var(--t-body); line-height: 1.35; }
 .tile .sm { font-size: var(--t-small); color: var(--soft); line-height: 1.45; }
 .tile .sm a:hover { color: var(--ink); }
+.tile .maker a { color: var(--ink); text-underline-offset: 3px; }
 .tile .big { font: 300 var(--t-sub)/1.1 var(--round); }
 .tile.statement { grid-column: 1 / -1; }
 .tile.mail { grid-column: 1 / -1; }

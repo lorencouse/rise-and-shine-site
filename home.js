@@ -97,4 +97,8 @@ render();
 // entrances, once per part
 const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
 $$('.rise').forEach((el) => io.observe(el));
-const v = $('video'); if (matchMedia('(prefers-reduced-motion: reduce)').matches && v) { v.removeAttribute('autoplay'); v.pause(); }
+// the closing timelapse loads and plays only while on screen, and never under reduced motion
+const v = $('video');
+if (v && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) v.play().catch(() => {}); else v.pause(); }), { rootMargin: '200px 0px' }).observe(v);
+}
