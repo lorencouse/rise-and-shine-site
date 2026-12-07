@@ -5,6 +5,9 @@
 .hero h1 { font-size: var(--t-display); }
 .hero h1 span { display: block; }
 .hero h1 .b { text-align: right; }
+/* the name and category, read first by people and search engines; the poetic line stays the display */
+.hero h1 .eyebrow { font: 600 var(--t-small)/1.35 var(--sans); letter-spacing: 0; color: var(--sun); margin-bottom: 10px; text-wrap: balance; }
+.hero .below { margin-top: 16px; }
 .reel { margin: 12px 0 16px; }
 .sliver { height: 28px; overflow: hidden; border-radius: 0 0 22px 22px; background: var(--s1); display: flex; align-items: flex-end; justify-content: space-between; padding: 0 18px 6px; font-size: var(--t-small); color: var(--soft); }
 .sliver.next { border-radius: 22px 22px 0 0; align-items: flex-start; padding: 6px 18px 0; }
@@ -155,11 +158,12 @@ details p { padding: 0 20px 20px; max-width: 52ch; }
   :root { --t-display: clamp(40px, 3.5vw, 60px); }
   .hero { display: grid; grid-template-columns: 1fr minmax(420px, 30vw) 1fr; grid-template-rows: 1fr auto; column-gap: 40px; align-items: center; padding-top: 0; height: calc(100svh - 84px); min-height: 660px; }
   .hero h1 { grid-column: 1 / -1; grid-row: 1; display: grid; grid-template-columns: subgrid; align-items: center; }
-  .hero h1 .a { grid-column: 1; white-space: nowrap; }
-  .hero h1 .b { grid-column: 3; white-space: nowrap; }
+  .hero h1 .eyebrow { grid-column: 1; grid-row: 1; align-self: end; }
+  .hero h1 .a { grid-column: 1; grid-row: 2; white-space: nowrap; }
+  .hero h1 .b { grid-column: 3; grid-row: 2; white-space: nowrap; }
   .reel { grid-column: 2; grid-row: 1 / span 2; margin: 0; position: relative; z-index: 1; }
   .sliver { height: 56px; }
-  .hero .below { grid-column: 1; grid-row: 2; align-self: end; padding-bottom: 32px; }
+  .hero .below { grid-column: 1; grid-row: 2; align-self: end; padding-bottom: 32px; margin-top: 0; }
   section { padding-block: 160px; }
   .sec-h { margin-bottom: 56px; }
   .light { grid-template-columns: 3fr 4fr 5fr; column-gap: 32px; }
