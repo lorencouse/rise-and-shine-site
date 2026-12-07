@@ -147,6 +147,7 @@ details p { padding: 0 20px 20px; max-width: 52ch; }
 /* the adaptation: wider screens */
 @media (min-width: 768px) {
   .cells { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .cell:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .light-list { gap: 56px; }
   .light { grid-template-columns: 5fr 7fr; align-items: center; column-gap: 24px; }
   .light-word { grid-column: 2; }
@@ -173,8 +174,9 @@ details p { padding: 0 20px 20px; max-width: 52ch; }
   .pick .sec-h { margin-left: calc((100% - 64px) * 3 / 12 + 32px); }
   .cells { grid-template-columns: repeat(3, 1fr); }
   .cell { min-height: 440px; }
-  .cell:nth-child(2), .cell:nth-child(4), .cell:nth-child(6) { flex-direction: column-reverse; padding: 0 0 24px; }
-  .cell:nth-child(2) .frag, .cell:nth-child(6) .frag { border-radius: 0 0 18px 0; margin: -1px 24px 0 0; border: 1px solid rgba(255,255,255,.10); border-left: 0; border-top: 0; }
+  .cell:last-child:nth-child(odd) { grid-column: auto; }
+  .cell:nth-child(2), .cell:nth-child(4), .cell:nth-child(6), .cell:nth-child(8) { flex-direction: column-reverse; padding: 0 0 24px; }
+  .cell:nth-child(2) .frag, .cell:nth-child(6) .frag, .cell:nth-child(8) .frag { border-radius: 0 0 18px 0; margin: -1px 24px 0 0; border: 1px solid rgba(255,255,255,.10); border-left: 0; border-top: 0; }
   .cell:nth-child(4) .frag { border-radius: 0 0 0 18px; margin: -1px 0 0 24px; border: 1px solid rgba(255,255,255,.10); border-right: 0; border-top: 0; }
   .fields { grid-template-columns: repeat(4, 1fr); }
   .field { min-height: 84svh; padding: 40px var(--m) 32px; display: grid; grid-template-rows: 22svh auto 1fr auto; gap: 0; }
