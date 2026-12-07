@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to wake up at sunrise on iPhone: Shortcuts or an app</title>
+<meta name="description" content="Two ways to wake with the sun on iPhone: a free Shortcuts automation tied to sunrise, or a sunrise alarm app. What each one can and can't do.">
+<meta name="apple-itunes-app" content="app-id=6821180122">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0d0f24">
+<link rel="canonical" href="https://lorencouse.github.io/rise-and-shine-site/wake-up-at-sunrise-iphone.html">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="img/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Rise and Shine">
+<meta property="og:title" content="How to wake up at sunrise on iPhone">
+<meta property="og:description" content="A free Shortcuts automation or a sunrise alarm app: what each one can and can't do.">
+<meta property="og:url" content="https://lorencouse.github.io/rise-and-shine-site/wake-up-at-sunrise-iphone.html">
+<meta property="og:image" content="https://lorencouse.github.io/rise-and-shine-site/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rise and Shine: an alarm that follows the sun">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to wake up at sunrise on iPhone: Shortcuts or an app",
+  "description": "Two ways to wake with the sun on iPhone: a free Shortcuts automation tied to sunrise, or a sunrise alarm app. What each one can and can't do.",
+  "url": "https://lorencouse.github.io/rise-and-shine-site/wake-up-at-sunrise-iphone.html",
+  "mainEntityOfPage": "https://lorencouse.github.io/rise-and-shine-site/wake-up-at-sunrise-iphone.html",
+  "image": "https://lorencouse.github.io/rise-and-shine-site/img/og.png",
+  "datePublished": "2026-12-07",
+  "dateModified": "2026-12-07",
+  "inLanguage": "en",
+  "author": { "@type": "Organization", "@id": "https://lorencouse.github.io/rise-and-shine-site/#kouzr", "name": "Kouzr, Inc." },
+  "publisher": { "@type": "Organization", "@id": "https://lorencouse.github.io/rise-and-shine-site/#kouzr", "name": "Kouzr, Inc." },
+  "isPartOf": { "@id": "https://lorencouse.github.io/rise-and-shine-site/#website" },
+  "about": ["iPhone", "Shortcuts", "Sunrise alarm"],
+  "citation": [
+    "https://support.apple.com/guide/shortcuts/event-triggers-apd932ff833f/ios",
+    "https://support.apple.com/guide/shortcuts/add-automations-apdfbdbd7123/ios",
+    "https://support.apple.com/guide/shortcuts/intro-to-automation-shortcuts-apd690170742/ios"
+  ]
+}
+</script>
+<link rel="stylesheet" href="style.css">
+<script src="sun.js" defer></script>
+</head>
+<body>
+<header>
+  <a class="wordmark" href="./">Rise and Shine</a>
+  <nav aria-label="Site">
+    <a class="nav-opt" href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <a class="btn" href="https://apps.apple.com/app/id6821180122">Get the app</a>
+  </nav>
+</header>
+
+<main class="doc">
+<article>
+<h1>How to wake up at sunrise on iPhone</h1>
+<p class="meta">Updated 7 December 2026 · From Kouzr, Inc., the makers of Rise and Shine</p>
+<p class="lede">A Clock alarm rings at the same time every day, while sunrise moves by hours over the year. There are two ways to keep up with the sun on iPhone: a Shortcuts automation, which is built in and free, or an alarm app that follows sunrise.</p>
+<p class="note">We make Rise and Shine, one of those apps. We've tried to be fair to both, and every claim about Shortcuts links to Apple's own guide.</p>
+
+<h2>Option 1: a Shortcuts automation</h2>
+<p>The Shortcuts app can run an automation at sunrise every day. Apple's <a href="https://support.apple.com/guide/shortcuts/event-triggers-apd932ff833f/ios">event triggers guide</a> says the Time of Day trigger fires at sunrise "as determined by your current location in the Weather app".</p>
+<ol>
+<li>In the Shortcuts app, open Automation and create a new personal automation.</li>
+<li>Choose the <strong>Time of Day</strong> trigger, then <strong>Sunrise</strong>.</li>
+<li>If you want it earlier or later, pick 15, 30 or 45 minutes, or 1, 2, 3 or 4 hours, before or after sunrise.</li>
+<li>Set Repeat to Daily, or Weekly on the days you choose.</li>
+<li>Add the actions to run, such as playing music or starting a timer in Clock.</li>
+<li>Let it run without asking. Apple's <a href="https://support.apple.com/guide/shortcuts/add-automations-apdfbdbd7123/ios">Add automations guide</a> lists Time of Day among the automations that can run without asking you first. Otherwise you get a notification asking you to run it.</li>
+</ol>
+
+<h3>What it does well</h3>
+<ul>
+<li>It's free and already on your iPhone.</li>
+<li>It can do far more than make a sound: play a playlist, turn on HomeKit lights, change a Focus, or anything else Shortcuts can do.</li>
+<li>It follows sunrise wherever the Weather app thinks you are.</li>
+</ul>
+
+<h3>Where it falls short as an alarm</h3>
+<ul>
+<li><strong>It's an automation, not an alarm.</strong> It runs your actions at that moment. It doesn't add an alarm to the Clock app, so what you hear, and whether it gets through Silent mode or a Focus, depends on the actions you pick and your settings.</li>
+<li><strong>Sunrise and sunset only.</strong> There is no trigger for dawn or first light, just a fixed step before sunrise. The real gap moves with the seasons. In London, dawn comes 48 minutes before sunrise in June and 40 in December (<a href="first-light-dawn-sunrise.html">see the tables</a>).</li>
+<li><strong>Offsets come in steps.</strong> You get 15, 30 or 45 minutes, or whole hours up to four.</li>
+<li><strong>No wake window.</strong> The trigger follows sunrise however early it gets. On 21 June that is 4:43 in London and 5:25 in New York. To hold it back, you have to build the condition yourself with an If action.</li>
+<li><strong>One device.</strong> Apple's <a href="https://support.apple.com/guide/shortcuts/intro-to-automation-shortcuts-apd690170742/ios">automation guide</a> says "Automation shortcuts are specific to a device", so you set it up on each one.</li>
+</ul>
+
+<h2>Option 2: a sunrise alarm app</h2>
+<p>An app built for this sets a real alarm and moves it every day. Here is what <a href="./">Rise and Shine</a> does. Other sunrise alarm apps differ, so check what each one offers.</p>
+<ul>
+<li><strong>A real alarm.</strong> It rings through Silent mode and Focus, like the Clock app, full-screen on the Lock Screen, in the Dynamic Island and on Apple Watch, even when the app is closed.</li>
+<li><strong>First light, dawn or sunrise.</strong> Pick the light you want to wake to, then move the alarm earlier or later from it.</li>
+<li><strong>A wake window.</strong> Set "no earlier than" and "no later than", and the alarm stays inside those hours in midsummer and midwinter. With no sunrise at all, in polar day or night, it rings at the latest time in your window.</li>
+<li><strong>Your own weekends.</strong> Give Saturday and Sunday a different rule, skip a morning, or ring at a set time just once.</li>
+<li><strong>Travel.</strong> With travel updates on, the alarm moves to local sunrise when you change time zones, without opening the app.</li>
+</ul>
+<p>What it doesn't do: it won't run other actions like turning on lights, which Shortcuts can. It needs iOS 26 or later. It is free, with no ads and no in-app purchases.</p>
+
+<h2>Side by side</h2>
+<div class="table-wrap" role="region" aria-labelledby="cap-compare" tabindex="0">
+  <table class="data compare">
+    <caption id="cap-compare">Shortcuts sunrise automation and Rise and Shine, as of December 2026</caption>
+    <thead><tr><th scope="col">&nbsp;</th><th scope="col">Shortcuts automation</th><th scope="col">Rise and Shine</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Cost</th><td>Free, built in</td><td>Free, no ads or in-app purchases</td></tr>
+      <tr><th scope="row">Wakes you with</th><td>Whatever actions you add</td><td>An alarm, like the Clock app's</td></tr>
+      <tr><th scope="row">Through Silent and Focus</th><td>Depends on the actions and your settings</td><td>Yes</td></tr>
+      <tr><th scope="row">Light to follow</th><td>Sunrise or sunset</td><td>First light, dawn or sunrise</td></tr>
+      <tr><th scope="row">Earlier or later</th><td>15, 30 or 45 min, or 1 to 4 hours</td><td>An offset you set</td></tr>
+      <tr><th scope="row">Wake window</th><td>Build it with an If action</td><td>Built in</td></tr>
+      <tr><th scope="row">Location</th><td>Current location in Weather</td><td>Your iPhone's location, or a place you choose</td></tr>
+      <tr><th scope="row">Lights, music and more</th><td>Yes</td><td>No</td></tr>
+      <tr><th scope="row">Needs</th><td>The Shortcuts app</td><td>iOS 26 or later</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2>Which to choose</h2>
+<p>Use a <strong>Shortcuts automation</strong> if you want something to happen around sunrise, such as lights coming on or music starting, and you don't need it to wake you through Silent mode or keep to set hours.</p>
+<p>Use a <strong>sunrise alarm app</strong> if you want a real alarm that moves with the light, can follow dawn or first light, and stays inside the hours you choose. You can use both: an app for the alarm, and a Shortcuts automation for the lights.</p>
+
+<h2>Sources</h2>
+<ul class="sources">
+<li>Apple Support: <a href="https://support.apple.com/guide/shortcuts/event-triggers-apd932ff833f/ios">Event triggers in Shortcuts on iPhone or iPad</a>. The Sunrise and Sunset options, the offsets and Repeat.</li>
+<li>Apple Support: <a href="https://support.apple.com/guide/shortcuts/add-automations-apdfbdbd7123/ios">Add automations to Shortcuts on iPhone or iPad</a>. Which automations can run without asking.</li>
+<li>Apple Support: <a href="https://support.apple.com/guide/shortcuts/intro-to-automation-shortcuts-apd690170742/ios">Intro to shortcuts with automations on iPhone or iPad</a>. Confirmation notifications, and automations being per device.</li>
+<li>Sunrise and dawn times: <a href="first-light-dawn-sunrise.html">First light, dawn and sunrise</a> on this site.</li>
+</ul>
+
+<p class="actions"><a class="btn" href="https://apps.apple.com/app/id6821180122">Get Rise and Shine free</a><a href="./">Back to home</a></p>
+</article>
+</main>
+
+<footer>
+  <div class="tile statement">
+    <p class="lg">Rise and Shine works out sunrise on your phone and nowhere else.</p>
+    <p class="sm maker">Made by <a href="https://apps.apple.com/us/developer/kouzr-inc/id6813197802">Kouzr, Inc.</a>, the developer of Rise and Shine. Help and bug reports go straight to the people who build it.</p>
+    <p class="sm">Free on the App Store for iPhone and Apple Watch. Requires iOS 26 or later.</p>
+  </div>
+  <div class="tile nav"><p class="tile-h">Pages</p>
+    <ul><li><a href="./">Home</a></li><li><a href="first-light-dawn-sunrise.html">First light, dawn and sunrise</a></li><li><a href="wake-up-at-sunrise-iphone.html">Wake at sunrise on iPhone</a></li><li><a href="support.html">Support</a></li><li><a href="privacy.html">Privacy policy</a></li><li><a href="https://apps.apple.com/app/id6821180122">App Store</a></li></ul></div>
+  <div class="tile sky" data-sky hidden><p class="tile-h">Tomorrow's sunrise in <span data-sky="city">your city</span></p><p class="big" data-sky="next">Worked out on your phone</p></div>
+  <div class="tile mail"><p class="tile-h">Help and bugs</p><a href="mailto:cousethemouse@gmail.com">cousethemouse@gmail.com</a></div>
+  <div class="tile mark" aria-hidden="true"><p>Rise and Shine</p></div>
+  <a class="tile go" href="https://apps.apple.com/app/id6821180122">Get it free
+    <svg width="56" height="32" viewBox="0 0 56 32" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16h46M36 3l14 13-14 13"/></svg></a>
+</footer>
+</body>
+</html>

@@ -101,4 +101,45 @@ footer { padding: 6px; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; 
 .doc .lede { font-size: 22px; line-height: 1.45; }
 .doc .actions { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; margin-top: 32px; }
 .doc .actions a:not(.btn) { color: var(--ink); }
+.doc ol { padding-left: 1.4em; margin: 0 0 14px; }
+.doc .note { color: var(--soft); font-size: var(--t-small); line-height: 1.5; }
+.doc .sources li { font-size: var(--t-small); color: var(--soft); }
+
+/* data tables on the explainer pages: they scroll sideways inside their own box on a narrow screen, never the page */
+.table-wrap { margin: 20px 0 16px; overflow-x: auto; border-radius: 18px; background: var(--s1); }
+.table-wrap:focus-visible { outline-offset: 0; }
+.data { width: 100%; border-collapse: collapse; font-size: var(--t-small); line-height: 1.4; }
+.data caption { caption-side: top; text-align: left; padding: 16px 16px 4px; color: var(--soft); }
+.data th, .data td { padding: 10px 12px; text-align: left; vertical-align: top; border-top: 1px solid var(--s2); }
+.data thead th { font-weight: 600; color: var(--soft); border-top: 0; vertical-align: bottom; }
+.data thead th span, .data tbody th span { display: block; font-weight: 400; }
+.data tbody th { font-weight: 600; }
+.data tbody th span { color: var(--soft); }
+.data th:first-child, .data td:first-child { padding-left: 16px; }
+.data th:last-child, .data td:last-child { padding-right: 16px; }
+/* the city tables: times line up, the city stays in view while the times scroll */
+.data.times td { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.data.times tbody th, .data.times thead th:first-child { position: sticky; left: 0; background: var(--s1); }
+.data td.none { color: var(--soft); white-space: normal; min-width: 7ch; }
+.data.compare tbody th { min-width: 9ch; }
+/* phones: the city tables tighten to fit; the stages table becomes one card per stage */
+@media (max-width: 599px) {
+  .data.times { font-size: 14px; }
+  .data.times th, .data.times td { padding: 9px 4px; }
+  .data.times th:first-child, .data.times td:first-child { padding-left: 10px; }
+  .data.times thead th { font-size: 13px; }
+  .data td.none { min-width: 0; }
+  /* the gap column is derived from the others and given in the text below the tables */
+  .data.times th:last-child, .data.times td:last-child { display: none; }
+  .data.times th:nth-last-child(2), .data.times td:nth-last-child(2) { padding-right: 12px; }
+  .data.times caption { padding-inline: 12px; }
+  .data.stages thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .data.stages tr { display: block; padding: 14px 16px; border-top: 1px solid var(--s2); }
+  .data.stages th, .data.stages td { display: block; padding: 0; border: 0; }
+  .data.stages td:nth-child(2) { color: var(--sun); margin: 2px 0 6px; }
+}
+@media (min-width: 600px) {
+  .data.stages th[scope="row"] { min-width: 9ch; }
+  .data.stages td:nth-child(2) { min-width: 8ch; }
+}
 @media (min-width: 768px) { .doc { padding-top: 80px; } }
