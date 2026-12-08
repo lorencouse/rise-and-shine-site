@@ -1,6 +1,9 @@
 // Fills the per-city tables on first-light-dawn-sunrise.html from sun.js, the same sunrise maths
 // the home page and the app use, so the page ships plain HTML that needs no script to read.
-// Run after changing sun.js, the cities or the dates:  node scripts/twilight-tables.mjs
+// Run after changing sun.js, the cities or the dates, and once a year so the figures stay current:
+//   node scripts/twilight-tables.mjs [year]
+// The year defaults to the current one. Times move by about a minute from one year to the next,
+// so the page names the year the figures were worked out for rather than presenting them as fixed.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
@@ -14,8 +17,9 @@ vm.createContext(ctx);
 vm.runInContext(`${readFileSync(`${root}sun.js`, 'utf8')}\nthis.api = { sunEvent, CITIES, minutesInZone };`, ctx);
 const { sunEvent, CITIES, minutesInZone } = ctx.api;
 
-const YEAR = 2026;
-const DATES = [['jun', 6, 21, '21 June 2026'], ['dec', 12, 21, '21 December 2026']];
+const YEAR = Number(process.argv[2] ?? new Date().getUTCFullYear());
+if (!Number.isInteger(YEAR) || YEAR < 2000 || YEAR > 2100) throw new Error(`bad year: ${process.argv[2]}`);
+const DATES = [['jun', 6, 21, '21 June'], ['dec', 12, 21, '21 December']];
 const SHOWN = ['Singapore', 'Mumbai', 'Sydney', 'Los Angeles', 'New York', 'London', 'Stockholm', 'Reykjavík', 'Tromsø'];
 // The sun's altitude at each moment: astronomical (first light), nautical, civil (dawn), sunrise.
 const COLS = [-18, -12, -6, -0.833];
@@ -43,7 +47,7 @@ function table(id, month, day, label) {
     `<!-- generated:${id} by scripts/twilight-tables.mjs; do not edit by hand -->`,
     `<div class="table-wrap" role="region" aria-labelledby="cap-${id}" tabindex="0">`,
     `  <table class="data times">`,
-    `    <caption id="cap-${id}">Morning of ${label}, local time (a.m.)</caption>`,
+    `    <caption id="cap-${id}">Morning of ${label}, local time (a.m.), worked out for ${YEAR}</caption>`,
     `    <thead><tr><th scope="col">City</th><th scope="col">First light <span>−18°</span></th><th scope="col">Nautical <span>−12°</span></th><th scope="col">Dawn <span>−6°</span></th><th scope="col">Sunrise</th><th scope="col">First light to sunrise</th></tr></thead>`,
     `    <tbody>`,
     ...rows,
@@ -61,4 +65,4 @@ for (const [id, month, day, label] of DATES) {
   html = html.replace(re, () => table(id, month, day, label));
 }
 writeFileSync(page, html);
-console.log('updated', page);
+console.log('updated', page, 'for', YEAR);
