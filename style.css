@@ -143,3 +143,18 @@ footer { padding: 6px; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; 
   .data.stages td:nth-child(2) { min-width: 8ch; }
 }
 @media (min-width: 768px) { .doc { padding-top: 80px; } }
+
+/* the latest-sunrise table: a date sits under each time */
+.data.paired td span { display: block; color: var(--soft); font-size: 13px; }
+/* the year chart on the solstice explainer: a static SVG drawn by scripts/twilight-tables.mjs */
+.chart { margin: 24px 0 16px; padding: 16px 12px 14px; border-radius: 18px; background: var(--s1); }
+.chart svg { display: block; width: 100%; max-width: 520px; height: auto; margin: 0 auto; overflow: visible; }
+.chart .grid { stroke: var(--s2); stroke-width: 1; }
+.chart .tick { stroke: var(--soft); stroke-width: 1; }
+.chart .solstice { stroke: var(--moon); stroke-width: 1.5; stroke-dasharray: 4 4; }
+.chart .line { fill: none; stroke: var(--sunrise); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.chart .dot { fill: var(--sun); stroke: var(--s1); stroke-width: 2; }
+.chart text { font: 400 13px/1 var(--sans); }
+.chart .axis { fill: var(--soft); }
+.chart .note { fill: var(--ink); font-weight: 600; }
+.chart figcaption { margin-top: 10px; padding-inline: 4px; color: var(--soft); font-size: var(--t-small); line-height: 1.45; }
