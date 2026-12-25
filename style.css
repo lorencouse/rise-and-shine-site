@@ -42,7 +42,7 @@ header nav a:not(.btn) { text-decoration: none; color: var(--soft); padding: 12p
 header nav a:not(.btn):hover, header nav a[aria-current] { color: var(--ink); }
 header .btn { min-height: 44px; padding: 0 16px; font-size: var(--t-small); white-space: nowrap; }
 .only-wide { display: none; }
-@media (max-width: 399px) { header nav { gap: 16px; } header nav .nav-opt { display: none; } }
+@media (max-width: 399px) { header, header nav { gap: 12px; } header .btn { padding: 0 12px; } header nav .nav-opt { display: none; } }
 @media (min-width: 768px) { .only-wide { display: inline; } }
 @media (min-width: 1100px) { header { padding-block: 20px; } }
 
@@ -98,6 +98,7 @@ footer { padding: 6px; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; 
 .doc a:not(.btn) { color: var(--sun); text-underline-offset: 3px; }
 .doc a:not(.btn):hover { color: var(--sun-hi); }
 .doc .meta { color: var(--soft); font-size: var(--t-small); margin-bottom: 20px; }
+.doc .meta time { white-space: nowrap; }
 .doc .lede { font-size: 22px; line-height: 1.45; }
 .doc .actions { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; margin-top: 32px; }
 .doc .actions a:not(.btn) { color: var(--ink); }
